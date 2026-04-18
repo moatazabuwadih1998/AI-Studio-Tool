@@ -1,0 +1,13 @@
+{
+  "name": "TS•AI Studio",
+  "short_name": "TS•AI",
+  "description": "منصة الذكاء الاصطناعي لتحليل النصوص والهوية البصرية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#FF6B00",
+  "icons": [{"src": "/logo.png", "sizes": "512x512", "type": "image/png"}],
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["productivity", "utilities"]
+}

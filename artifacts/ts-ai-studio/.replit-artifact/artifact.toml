@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "TS•AI Studio"
+version = "1.0.0"
+id = "artifacts/ts-ai-studio"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20407
+
+[services.development]
+run = "pnpm --filter @workspace/ts-ai-studio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ts-ai-studio", "run", "build" ]
+publicDir = "artifacts/ts-ai-studio/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20407"
+BASE_PATH = "/"

@@ -16,6 +16,24 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### TS•AI Studio (`artifacts/ts-ai-studio`)
+- **Type**: React + Vite web app
+- **Preview Path**: `/`
+- **Port**: 20407
+- **Description**: Full AI-powered platform with two main tools:
+  - **TextSnap** (حصّاد الكلمات): Arabic/English text analysis, stats, sentiment analysis, text transformations, clipboard AI, history via IndexedDB
+  - **Aikonati** (أيقوناتي): Visual identity analyzer - favicon extraction, color palette, brand analysis, OG preview
+- **Features**: Dark/Light mode, RTL support, Cairo font, Glassmorphism UI, framer-motion animations, PWA with manifest + service worker
+- **Pages**: Home, TextSnap, Aikonati, About, Contact
+- **Developer**: Moataz Abu Wadih (معتز الديراوي)
+
+### API Server (`artifacts/api-server`)
+- **Type**: Express API
+- **Preview Path**: `/api`
+- **Port**: 8080
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
